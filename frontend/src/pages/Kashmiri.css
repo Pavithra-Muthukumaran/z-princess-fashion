@@ -1,0 +1,85 @@
+.kashmiri-page {
+  font-family: Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.hero-container {
+  text-align: center;
+  background: #f9f1f1;
+  padding: 80px 20px;
+  border-radius: 10px;
+}
+
+.hero-container h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-container p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+
+.features-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.feature-row {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.feature-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.feature-row img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.feature-content {
+  flex: 1;
+}
+
+.feature-content h2 {
+  margin-bottom: 15px;
+  color: #b11226;
+}
+
+.feature-content p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .feature-row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .feature-row.reverse {
+    flex-direction: column;
+  }
+
+  .feature-row img {
+    width: 100%;
+    height: auto;
+  }
+}
